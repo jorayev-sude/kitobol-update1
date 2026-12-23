@@ -1,0 +1,38 @@
+# Operatsion tizim fayllari
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Muharrirlar (IDE)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Maxfiy ma'lumotlar va loglar
+.env
+.env.local
+.env.*.local
+*.log
+
+# Node.js / JS
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+db.sqlite3
